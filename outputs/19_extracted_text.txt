@@ -1,0 +1,4 @@
+COMPUTER VISION LAB - OCR TEST
+Animals: Dog, Elephant, Horse, Cat, Cow
+Unit Vl: Optical Character Recognition
+OpenCV 5.0 + Tesseract / Python 2026
